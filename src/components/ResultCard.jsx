@@ -1,6 +1,5 @@
 function ResultCard({ result }) {
   return (
- 
     <div className="result">
       <h2>{result.name}</h2>
 
@@ -18,7 +17,5 @@ function ResultCard({ result }) {
     </div>
   );
 }
-
-
 
 export default ResultCard;

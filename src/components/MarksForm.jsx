@@ -57,9 +57,12 @@ function MarksForm({ setResult }) {
       <input placeholder="English" onChange={e => setEnglish(e.target.value)} />
       <input placeholder="Maths" onChange={e => setMaths(e.target.value)} />
       <input placeholder="Science" onChange={e => setScience(e.target.value)} />
-      <input placeholder="Social Science" onChange={e => setSocial(e.target.value)} />
+      <input
+        placeholder="Social Science"
+        onChange={e => setSocial(e.target.value)}
+      />
 
-      {error && <p style={{ color: "red" }}>{error}</p>}
+      {error && <p className="error">{error}</p>}
 
       <button onClick={analyze}>Analyze</button>
     </div>

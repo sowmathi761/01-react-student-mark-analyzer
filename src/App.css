@@ -7,14 +7,13 @@ body {
   min-height: 100vh;
 }
 
-/* COMMON SECTION STYLE */
 .section {
   padding: 30px;
   display: flex;
   justify-content: center;
 }
 
-/* 1️⃣ HEADER – PALE GREEN */
+/* Header - Pale Green */
 .header-section {
   background-color: #e6f7e6;
 }
@@ -23,7 +22,7 @@ body {
   color: #2f7d32;
 }
 
-/* 2️⃣ FORM – LIGHT YELLOW */
+/* Form - Light Yellow */
 .form-section {
   background-color: #fff9db;
 }
@@ -51,7 +50,12 @@ button {
   cursor: pointer;
 }
 
-/* 3️⃣ RESULT – DIFFERENT COLOR (LIGHT BLUE) */
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* Result - Light Blue */
 .result-section {
   background-color: #e8f1ff;
 }
