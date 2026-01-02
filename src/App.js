@@ -1,23 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import Header from "./components/Header";
+import MarksForm from "./components/MarksForm";
+import ResultCard from "./components/ResultCard";
+import "./App.css";
 
 function App() {
+  const [result, setResult] = useState(null);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <div className="section header-section">
+        <Header />
+      </div>
+
+      <div className="section form-section">
+        <MarksForm setResult={setResult} />
+      </div>
+
+      {result && (
+        <div className="section result-section">
+          <ResultCard result={result} />
+        </div>
+      )}
     </div>
   );
 }
